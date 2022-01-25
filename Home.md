@@ -13,3 +13,6 @@
 </details>
 
 Конф. новые сети удобно через [chainlist.org](https://chainlist.org) , там сверху поиск, всегда выбирай mainnet если выбор mainnet bkb или тестнет. Поставь наверное polygon, arbitrum и avalance
+
+
+https://github.com/Kostafun/kolyanu/wiki/ens-domain,-etherscan-%D0%B8-abracadabra.money
